@@ -6,12 +6,9 @@
   <title>Sistema de Gestão de Chamados — Santander</title>
   <meta name="description" content="Landing page do Sistema de Gestão de Chamados — simplicidade, acessibilidade e agilidade para suportar processos internos.">
   <style>
-    /* ==========================
-       Estilo principal (HTML + CSS)
-       Comentários em português conforme você prefere
-       ========================== */
+  
     :root{
-      --red:#e30613; /* vermelho principal */
+      --red:#e30613; 
       --black:#0b0b0b;
       --white:#ffffff;
       --muted:#f5f5f5;
@@ -81,7 +78,6 @@
     <header>
       <div class="brand">
         <div class="logo" aria-hidden="true">
-          <!-- ícone genérico de banco (SVG) -->
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M12 2l9 4v2H3V6l9-4zM4 10h16v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8z"/>
           </svg>
@@ -121,7 +117,6 @@
           </div>
 
           <div class="cta">
-            <!-- formulário simples: não envia nada, apenas demonstração -->
             <form id="demoForm" onsubmit="event.preventDefault(); alert('Obrigado! Em breve alguém entrará em contato.');">
               <div class="row">
                 <input type="text" placeholder="Seu nome completo" required>
@@ -158,8 +153,6 @@
         </div>
       </aside>
     </section>
-
-    <!-- Seção sobre / história -->
     <section id="sobre" class="split">
       <div class="card history">
         <h3>Descrição do projeto</h3>
@@ -200,10 +193,8 @@
       </div>
       <div style="margin-top:14px;color:#999">© Santander — Sistema de Gestão de Chamados · Projeto de melhoria interna</div>
     </footer>
-
-    <!-- Comentário: pequeno script apenas para interação demonstrativa -->
+    
     <script>
-      // script mínimo: nada de backend aqui, só demonstração
       document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
     </script>
   </div>
